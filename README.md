@@ -296,6 +296,3 @@ frida -U -f com.example.app -l sslpin_bypass_universal.js -l sslpin_bypass_nativ
 - [OWASP Mobile Security Testing Guide (MSTG)](https://owasp.org/www-project-mobile-security-testing-guide/)
 
 ---
-```
-
-Ce README est maintenant prêt à être utilisé pour votre laboratoire. Il contient toutes les étapes, les scripts nécessaires et les conseils de dépannage.
